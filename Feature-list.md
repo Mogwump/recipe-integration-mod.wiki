@@ -78,7 +78,7 @@ _**Using the Compressor for plates from ingots**_
 
 Using the Crystal Growth Chamber for crystals and budding blocks
 
-* 🟢 [Applied Energistics 2](https://modrinth.com/mod/ae2)
+* 🟢 [Energized Power](https://modrinth.com/mod/energized-power)
 
 ### 🟢 Sawmill
 
@@ -126,3 +126,5 @@ Using milk bottles to craft to and from milk buckets with modded buckets
 * 🟢 [The Aether](https://modrinth.com/mod/aether)
 * 🟢 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
 * 🟢 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+
+# 🟢 [Immersive Engineering](https://modrinth.com/mod/immersiveengineering) Features
