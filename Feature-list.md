@@ -200,6 +200,18 @@ Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?),
 
 * 🟡 [Create](https://modrinth.com/mod/create)
 
+# 🟡 [Project E](https://www.curseforge.com/minecraft/mc-mods/projecte) Features
+
+### 🟢 World transmutations
+
+* 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
+* 🟡 [Biomes O Plenty](https://modrinth.com/mod/biomes-o-plenty)
+* 🔴 [Create](https://modrinth.com/mod/create)
+* 🔴 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
+* 🔴 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
+* 🟡 [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone)
+* 🔴 [The Undergarden](https://modrinth.com/mod/the-undergarden)
+
 # 🟡 [The Bumblezone](https://modrinth.com/mod/the-bumblezone) Features
 
 ### 🟡 Queen Bee Colour Randomizer trades
