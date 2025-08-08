@@ -128,3 +128,105 @@ Using milk bottles to craft to and from milk buckets with modded buckets
 * 🟢 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
 
 # 🟢 [Immersive Engineering](https://modrinth.com/mod/immersiveengineering) Features
+
+### 🟢 Metal Press
+
+Uses tags for mod support. For all the tags, see the code. The format is #c:<type (ie gears, rods)>/<material> where <material> is the file name in src/main/resources/data/recipe_integration/recipe/immersiveengineering/metalpress
+
+Mods that have full support:
+
+**NOTE: "full support" means rods. More types coming soon. This notice will be removed when this mod is no longer in beta**
+
+* 🟢 [Electrodynamics](https://modrinth.com/mod/electrodynamics)
+* 🟡 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
+* 🟡 [Industrial Upgrade](https://modrinth.com/mod/industrialupgrade)
+* 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
+
+### 🟡 Sawmill
+
+* 🟡 [The Aether](https://modrinth.com/mod/aether)
+* 🟡 [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
+* 🔴 [Deep Aether](https://modrinth.com/mod/deep-aether)
+* 🟡 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
+* 🔴 [End's Phantasm](https://modrinth.com/mod/ends-phantasm) (Partial support? Note to self: double check this)
+* 🔴 [Evilcraft](https://modrinth.com/mod/evilcraft)
+* 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
+
+# 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics) Features
+
+### 🟢 Mechanical Squeezer for ores
+
+Uses tags for mod support. For all the tags, see the code.
+
+Mods that have full support:
+
+* 🟢 [Occultism](https://modrinth.com/mod/occultism)
+Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?), Occultism, etc
+
+# 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization) Features
+
+### 🔴 Copper Waxing Recipes
+
+* 🟡 [Create](https://modrinth.com/mod/create)
+
+### 🔴 Deepslate to regular ore crafting
+
+* 🟡 [Create](https://modrinth.com/mod/create)
+* 🔴 [Randomium](https://modrinth.com/mod/randomium-ore)
+* 🔴 [Useful Foundation](https://modrinth.com/mod/useful-foundation)
+
+# 🟡 [Mystical Agriculture](https://modrinth.com/mod/mystical-agriculture) Features
+
+### 🔴 Cow Essence Milk Bucket Crafting
+
+* 🟡 [The Aether](https://modrinth.com/mod/aether)
+* 🟡 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+
+### 🔴 Fire Essence Lava Bucket Crafting
+
+* 🟡 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+
+### 🔴 Water Essence Water Bucket Crafting
+
+* 🟡 [The Aether](https://modrinth.com/mod/aether)
+* 🟡 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+
+# 🟡 [PneumaticCraft: Repressurized](https://modrinth.com/mod/pneumaticcraft-repressurized) Features
+
+### 🟡 Electrostatic Grid Blocks
+
+* 🟡 [Create](https://modrinth.com/mod/create)
+
+# 🟡 [The Bumblezone](https://modrinth.com/mod/the-bumblezone) Features
+
+### 🟡 Queen Bee Colour Randomizer trades
+
+* 🟡 [Luminax](https://modrinth.com/mod/luminax)
+* 🟡 [Nature's Spirit](https://modrinth.com/mod/natures-spirit)
+* 🟡 [Project E](https://www.curseforge.com/minecraft/mc-mods/projecte)
+
+# 🟡 [Tough As Nails](https://modrinth.com/mod/tough-as-nails) Features
+
+### 🟢 Additional tags for blocks + armour
+
+Only partially complete for most mods here. This notice will be removed when this mod is no longer in beta.
+
+* 🟡 [DivineRPG](https://modrinth.com/mod/divinerpg)
+* 🟡 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
+* 🟡 [Farmer's Delight](https://modrinth.com/mod/farmers-delight)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+* 🟡 [Powah](https://modrinth.com/mod/powah)
+* 🟡 [Rechiseled](https://modrinth.com/mod/rechiseled)
+* 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
+* 🟡 [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+
+# 🔴 [Useful Machinery](https://modrinth.com/mod/useful-machinery) Features
+
+### 🟡 Crushing ores to raw
+
+* 🟡 [Create](https://modrinth.com/mod/create)
+* 🟡 [Extreme Reactors](https://modrinth.com/mod/extreme-reactors)
+* 🟡 [Oritech](https://modrinth.com/mod/oritech)
