@@ -9,8 +9,8 @@ Support for some mods is higher priority than others. I have colour-coded the fe
 |Colour   |Priority |Meaning|
 |---------|---------|-------|
 |🟢Green  |High     |Support will be continued for as long as it is possible. If an update allows for new compatibility, it will likely be added.|
-|🟡Yellow |Medium   |Support will likely be continued for as long as possible but features may only exist for certain mod combinations, and mod updates may not gain compatibility immediately..|
-|🔴 Red   |Low      |Support may be dropped, features may become incomplete with new mod updates.|
+|🟡Yellow |Medium   |Support will likely be continued for as long as possible but features may only exist for certain mod combinations, and new features/items from mod updates will likely take longer to gain compatibility.|
+|🔴 Red   |Low      |Support may be dropped or incomplete, features may become incomplete with new mod updates.|
 
 # 🟢[Ars Nouveau](https://modrinth.com/mod/ars-nouveau) Features
 
@@ -79,6 +79,12 @@ _**Using the Compressor for plates from ingots**_
 Using the Crystal Growth Chamber for crystals and budding blocks
 
 * 🟢 [Applied Energistics 2](https://modrinth.com/mod/ae2) (currently only partial support)
+
+### 🔴 Pulverizer
+
+Currently: dust from ores, dust from raw, dust from raw blocks
+
+* 🔴 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
 
 ### 🟢 Sawmill
 
@@ -160,6 +166,13 @@ Mods that have full support:
 
 * 🟢 [Occultism](https://modrinth.com/mod/occultism)
 Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?), etc
+
+# 🟢 [Mekanism](https://modrinth.com/mod/mekanism) features
+
+### 🟢 Enrichment Chamber ore -> dust, raw -> dust, raw block -> dust
+
+* 🟢 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
+* 🟡 [Occultism](https://modrinth.com/mod/occultism)
 
 # 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization) Features
 
