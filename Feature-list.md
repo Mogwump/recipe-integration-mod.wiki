@@ -22,23 +22,23 @@ Uses tags for mod support. For all the tags, see the code. It's c:ores/\<materia
 
 Mods that have full support:
 
-* 🟡 [Allthemodium](https://www.curseforge.com/minecraft/mc-mods/allthemodium)
+* 🔴 [Allthemodium](https://www.curseforge.com/minecraft/mc-mods/allthemodium)
 * 🟢 [Create](https://modrinth.com/mod/create)
 * 🔴 [DivineRPG](https://modrinth.com/mod/divinerpg)
-* 🟡 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
-* 🟡 [Evilcraft](https://modrinth.com/mod/evilcraft)
-* 🟡 [Extreme Reactors](https://modrinth.com/mod/extreme-reactors)
-* 🟢 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
+* 🔴 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
+* 🔴 [Evilcraft](https://modrinth.com/mod/evilcraft)
+* 🔴 [Extreme Reactors](https://modrinth.com/mod/extreme-reactors)
+* 🟡 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
 * 🟢 [Immersive Engineering](https://modrinth.com/mod/immersiveengineering)
 * 🟢 [Mekanism](https://modrinth.com/mod/mekanism)
-* 🟢 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
-* 🟡 [Mystical Agriculture](https://modrinth.com/mod/mystical-agriculture)
-* 🟢 [Occultism](https://modrinth.com/mod/occultism)
+* 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
+* 🔴 [Mystical Agriculture](https://modrinth.com/mod/mystical-agriculture)
+* 🟡 [Occultism](https://modrinth.com/mod/occultism)
 * 🟡 [Powah](https://modrinth.com/mod/powah)
 * 🟡 [RFTools Base](https://modrinth.com/mod/rftools-base)
-* 🟡 [Silent's Gems](https://modrinth.com/mod/silents-gems) (Note to self: double check this)
-* 🟡 [Stellaris](https://modrinth.com/mod/stellaris)
-* 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
+* 🔴 [Silent's Gems](https://modrinth.com/mod/silents-gems) (Note to self: double check this)
+* 🔴 [Stellaris](https://modrinth.com/mod/stellaris)
+* 🔴 [The Undergarden](https://modrinth.com/mod/the-undergarden)
 
 ### 🟡 Manipulation Essence Crafting
 
@@ -78,7 +78,7 @@ _**Using the Compressor for plates from ingots**_
 
 Using the Crystal Growth Chamber for crystals and budding blocks
 
-* 🟢 [Energized Power](https://modrinth.com/mod/energized-power)
+* 🟢 [Applied Energistics 2](https://modrinth.com/mod/ae2) (currently only partial support)
 
 ### 🟢 Sawmill
 
@@ -108,13 +108,13 @@ Log/wood stripping using the cutting board
 * 🟢 [The Aether](https://modrinth.com/mod/aether)
 * 🟢 [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 * 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
-* 🟢 [Create: Garnished](https://modrinth.com/mod/create-garnished)
+* 🟡 [Create: Garnished](https://modrinth.com/mod/create-garnished)
 * 🟡 [Deep Aether](https://modrinth.com/mod/deep-aether)
 * 🟢 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
-* 🟡 [End's Phantasm](https://modrinth.com/mod/ends-phantasm) (Partial support? Note to self: double check this)
-* 🟢 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
-* 🟢 [Evilcraft](https://modrinth.com/mod/evilcraft)
-* 🟢 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+* 🔴 [End's Phantasm](https://modrinth.com/mod/ends-phantasm) (Partial support? Note to self: double check this)
+* 🟡 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
+* 🟡 [Evilcraft](https://modrinth.com/mod/evilcraft)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
 * 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics)
 * 🟢 [Regions Unexplored](https://modrinth.com/mod/regions-unexplored)
 * 🟡 [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
@@ -135,11 +135,9 @@ Uses tags for mod support. For all the tags, see the code. The format is #c:<typ
 
 Mods that have full support:
 
-**NOTE: "full support" means rods. More types coming soon. This notice will be removed when this mod is no longer in beta**
-
 * 🟢 [Electrodynamics](https://modrinth.com/mod/electrodynamics)
 * 🟡 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
-* 🟡 [Industrial Upgrade](https://modrinth.com/mod/industrialupgrade)
+* 🔴 [Industrial Upgrade](https://modrinth.com/mod/industrialupgrade)
 * 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
 
 ### 🟡 Sawmill
@@ -148,7 +146,7 @@ Mods that have full support:
 * 🟡 [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 * 🔴 [Deep Aether](https://modrinth.com/mod/deep-aether)
 * 🟡 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
-* 🔴 [End's Phantasm](https://modrinth.com/mod/ends-phantasm) (Partial support? Note to self: double check this)
+* 🔴 [End's Phantasm](https://modrinth.com/mod/ends-phantasm)
 * 🔴 [Evilcraft](https://modrinth.com/mod/evilcraft)
 * 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
 
@@ -161,7 +159,7 @@ Uses tags for mod support. For all the tags, see the code.
 Mods that have full support:
 
 * 🟢 [Occultism](https://modrinth.com/mod/occultism)
-Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?), Occultism, etc
+Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?), etc
 
 # 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization) Features
 
@@ -202,7 +200,41 @@ Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?),
 
 # 🟡 [Project E](https://www.curseforge.com/minecraft/mc-mods/projecte) Features
 
-### 🟢 World transmutations
+### 🔴 EMC values + conversions
+
+**Note: Most support is only partial. This notice will be removed when this mod is no longer in beta.**
+
+Most base EMC values are somewhat arbitrary and may change in the future. Changing the values for base items will change the values for all other items that use them in their crafting recipe.
+
+There are also a few minor tweaks/fixes to existing EMC values (most notably dyes) as well as EMC for additional ingots using tags, and conversions using common ratios for gears, rods, dusts etc.
+
+* 🟡 [Advanced AE](https://modrinth.com/mod/advancedae)
+* 🟢 [Applied Energistics 2](https://modrinth.com/mod/ae2)
+* 🟢 [The Aether](https://modrinth.com/mod/aether)
+* 🔴 [Extreme Reactors](https://modrinth.com/mod/extreme-reactors)
+* 🟢 [Create](https://modrinth.com/mod/create)
+* 🟡 [Create: Aquatic Ambitions](https://modrinth.com/mod/create-aquatic-ambitions)
+* 🟡 [Create Crafts & Additions](https://modrinth.com/mod/createaddition)
+* 🟡 [Create: Deep Dark](https://modrinth.com/mod/create-deep-dark)
+* 🟡 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
+* 🔴 [DivineRPG](https://modrinth.com/mod/divinerpg)
+* 🟢 [Energized Power](https://modrinth.com/mod/energized-power)
+* 🔴 [Eternal Nether](https://modrinth.com/mod/eternal-nether)
+* 🔴 [Ex Deorum](https://modrinth.com/mod/ex-deorum)
+* 🟡 [Ex Machinis](https://modrinth.com/mod/ex-machinis)
+* 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
+* 🔴 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
+* 🔴 [Immersive Engineering](https://modrinth.com/mod/immersiveengineering)
+* 🔴 [Industrial Upgrade](https://modrinth.com/mod/industrialupgrade)
+* 🟢 [Luminax](https://modrinth.com/mod/luminax)
+* 🟢 [MEGA Cells](https://modrinth.com/mod/mega)
+* 🔴 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
+* 🔴 [Oritech](https://modrinth.com/mod/oritech)
+* 🟡 [PneumaticCraft: Repressurized](https://modrinth.com/mod/pneumaticcraft-repressurized)
+* 🟢 [Powah](https://modrinth.com/mod/powah)
+* 🟡 [The Bumblezone](https://modrinth.com/mod/the-bumblezone)
+
+### 🟡 World transmutations (Philosopher's Stone)
 
 * 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
 * 🟡 [Biomes O Plenty](https://modrinth.com/mod/biomes-o-plenty)
