@@ -165,9 +165,13 @@ Uses tags for mod support. For all the tags, see the code.
 Mods that have full support:
 
 * 🟢 [Occultism](https://modrinth.com/mod/occultism)
-Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?), etc
+Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?)
 
 # 🟢 [Mekanism](https://modrinth.com/mod/mekanism) features
+
+### 🟡 Crusher recipes (ingot -> dust)
+
+* 🟡 [Occultism](https://modrinth.com/mod/occultism)
 
 ### 🟢 Enrichment Chamber ore -> dust, raw -> dust, raw block -> dust
 
