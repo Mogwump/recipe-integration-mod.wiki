@@ -158,14 +158,20 @@ Mods that have full support:
 
 # 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics) Features
 
-### 🟢 Mechanical Squeezer for ores
+### 🟢 Squeezer + Mechanical Squeezer for ores
 
 Uses tags for mod support. For all the tags, see the code.
 
+Note: Squeezer and mechanical squeezer may not support the same ores. This notice will disappear when this is resolved.
+
 Mods that have full support:
 
+* 🟡 [Advent Of Ascension](https://modrinth.com/mod/adventofascension)
+* 🟡 [DivineRPG](https://modrinth.com/mod/divinerpg)
+* 🟡 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
+* 🟡 [Industrial Upgrade](https://modrinth.com/mod/industrialupgrade)
 * 🟢 [Occultism](https://modrinth.com/mod/occultism)
-Note to self: check these mods: Stellaris, The Undergarden, (AOA or DivineRPG?)
+Note to self: check these mods: Stellaris, The Undergarden
 
 # 🟢 [Mekanism](https://modrinth.com/mod/mekanism) features
 
