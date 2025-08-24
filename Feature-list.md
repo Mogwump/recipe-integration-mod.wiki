@@ -111,6 +111,7 @@ Using the Sawmill for 6 planks from 1 log
 Log/wood stripping using the cutting board
 
 * 🔴 [A Cold Day In The Nether](https://modrinth.com/mod/a-cold-day-in-the-nether)
+* 🔴 [Advent Of Ascension](https://modrinth.com/mod/adventofascension)
 * 🟢 [The Aether](https://modrinth.com/mod/aether)
 * 🟢 [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 * 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
@@ -183,6 +184,20 @@ Note to self: check these mods: Stellaris, The Undergarden
 
 * 🟢 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization)
 * 🟡 [Occultism](https://modrinth.com/mod/occultism)
+
+### 🟢 Sawmill
+
+Note: mostly just logs to planks right now. This notice will be removed when this feature is complete for all existing mods.
+
+* 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
+* 🟡 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
+* 🟡 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
+* 🟡 [Evilcraft](https://modrinth.com/mod/evilcraft)
+* 🟢 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
+* 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics)
+* 🟢 [Occultism](https://modrinth.com/mod/occultism)
+* 🟢 [Regions Unexplored](https://modrinth.com/mod/regions-unexplored)
+* 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
 
 # 🟡 [Modern Industrialization](https://modrinth.com/mod/modern-industrialization) Features
 
