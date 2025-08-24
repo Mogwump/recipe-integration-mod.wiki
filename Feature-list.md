@@ -12,7 +12,18 @@ Support for some mods is higher priority than others. I have colour-coded the fe
 |🟡Yellow |Medium   |Support will likely be continued for as long as possible but features may only exist for certain mod combinations, and new features/items from mod updates will likely take longer to gain compatibility.|
 |🔴 Red   |Low      |Support may be dropped or incomplete, features may become incomplete with new mod updates.|
 
-# 🟢[Ars Nouveau](https://modrinth.com/mod/ars-nouveau) Features
+# 🟢 [The Aether](https://modrinth.com/mod/aether) Features
+
+### 🟡 Block/item placement ban (fire, torches, etc...)
+
+* 🟢 [Actually Additions](https://modrinth.com/mod/actually-additions)
+* 🔴 [Evilcraft](https://modrinth.com/mod/evilcraft)
+
+### 🔴 Freezer ice recipes
+
+* 🟡 [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone)
+
+# 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau) Features
 
 ### 🟢 Scry Ritual
 
@@ -115,6 +126,7 @@ Log/wood stripping using the cutting board
 * 🟢 [The Aether](https://modrinth.com/mod/aether)
 * 🟢 [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 * 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
+* 🟡 [Biomes O Plenty](https://modrinth.com/mod/biomes-o-plenty)
 * 🟡 [Create: Garnished](https://modrinth.com/mod/create-garnished)
 * 🟡 [Deep Aether](https://modrinth.com/mod/deep-aether)
 * 🟢 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
@@ -123,6 +135,8 @@ Log/wood stripping using the cutting board
 * 🟡 [Evilcraft](https://modrinth.com/mod/evilcraft)
 * 🟡 [Forbidden And Arcanus](https://modrinth.com/mod/forbidden-arcanus)
 * 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics)
+* 🟡 [Nature's Spirit](https://modrinth.com/mod/natures-spirit)
+* 🟢 [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone)
 * 🟢 [Regions Unexplored](https://modrinth.com/mod/regions-unexplored)
 * 🟡 [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 
@@ -189,12 +203,15 @@ Note to self: check these mods: Stellaris, The Undergarden
 
 Note: mostly just logs to planks right now. This notice will be removed when this feature is complete for all existing mods.
 
+* 🟢 [The Aether](https://modrinth.com/mod/aether)
 * 🟢 [Ars Nouveau](https://modrinth.com/mod/ars-nouveau)
+* 🟡 [Deep Aether](https://modrinth.com/mod/deep-aether)
 * 🟡 [Deeper And Darker](https://modrinth.com/mod/deeperdarker)
 * 🟡 [Eternal Starlight](https://modrinth.com/mod/eternal-starlight)
 * 🟡 [Evilcraft](https://modrinth.com/mod/evilcraft)
 * 🟢 [GTCEu Modern](https://modrinth.com/mod/gregtechceu-modern)
 * 🟢 [Integrated Dynamics](https://modrinth.com/mod/integrated-dynamics)
+* 🟡 [Nature's Spirit](https://modrinth.com/mod/natures-spirit)
 * 🟢 [Occultism](https://modrinth.com/mod/occultism)
 * 🟢 [Regions Unexplored](https://modrinth.com/mod/regions-unexplored)
 * 🟡 [The Undergarden](https://modrinth.com/mod/the-undergarden)
